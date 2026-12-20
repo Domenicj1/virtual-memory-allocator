@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+*.so
+vmtest
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Gradescope submission metadata (contains private IDs)
+metadata.yml
